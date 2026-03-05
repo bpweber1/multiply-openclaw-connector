@@ -1,0 +1,13 @@
+{
+  "id": "multiply",
+  "name": "Multiply",
+  "description": "OpenClaw channel connector for the Multiply agent platform",
+  "version": "0.1.0",
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {}
+  },
+  "channels": ["multiply"],
+  "uiHints": {}
+}
