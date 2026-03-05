@@ -1,13 +1,20 @@
 {
-  "name": "@multiply/openclaw-connector",
+  "name": "@openclaw/multiply",
   "version": "0.1.0",
   "description": "OpenClaw channel connector for the Multiply agent platform",
   "type": "module",
   "main": "index.ts",
   "openclaw": {
-    "extensions": ["./index.ts"]
+    "extensions": [
+      "./index.ts"
+    ]
   },
-  "keywords": ["openclaw", "multiply", "channel", "plugin"],
+  "keywords": [
+    "openclaw",
+    "multiply",
+    "channel",
+    "plugin"
+  ],
   "author": "Brad Weber",
   "license": "MIT",
   "peerDependencies": {
